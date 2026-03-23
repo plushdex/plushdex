@@ -1,8 +1,36 @@
 @import "tailwindcss";
 
 @theme {
+  /* ── Typography ── */
   --font-sans: "DM Sans", system-ui, sans-serif;
   --font-serif: "Fraunces", Georgia, serif;
+
+  /* ── PlushDex Palette ── */
+  --color-pdx-bg: #F7F6F3;
+  --color-pdx-card: #FFFFFF;
+  --color-pdx-card-alt: #FAF9F6;
+  --color-pdx-border: #E8E6E1;
+  --color-pdx-border-light: #F0EEEA;
+  --color-pdx-text: #1C1B18;
+  --color-pdx-text-md: #5C5A54;
+  --color-pdx-text-lt: #8E8C86;
+  --color-pdx-accent: #C84432;
+  --color-pdx-accent-bg: #FDF2EF;
+  --color-pdx-accent-hover: #B33D2E;
+  --color-pdx-green: #2D8A55;
+  --color-pdx-green-bg: #EEF8F2;
+  --color-pdx-blue: #4A7FBA;
+  --color-pdx-blue-bg: #EDF4FB;
+  --color-pdx-gold: #B8860B;
+  --color-pdx-gold-bg: #FBF6EB;
+  --color-pdx-purple: #7B5EA7;
+  --color-pdx-purple-bg: #F3EFF8;
+
+  /* ── Border Radius ── */
+  --radius-card: 12px;
+
+  /* ── Max Width ── */
+  --max-width-content: 820px;
 }
 
 body {
@@ -10,12 +38,10 @@ body {
   color: #1C1B18;
 }
 
-/* Smooth scrolling */
 html {
   scroll-behavior: smooth;
 }
 
-/* Hide scrollbar on mobile tab bar area */
 @supports (padding-bottom: env(safe-area-inset-bottom)) {
   .mobile-tab-bar {
     padding-bottom: env(safe-area-inset-bottom);
